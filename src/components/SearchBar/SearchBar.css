@@ -1,0 +1,63 @@
+/* SearchBar wrapper and results — input row styles are in index.css */
+.searchbar-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.searchbar-icon {
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+
+.searchbar-results {
+  position: absolute;
+  top: calc(100% + 0.5rem);
+  left: 0;
+  right: 0;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow);
+  z-index: 200;
+  overflow: hidden;
+  max-height: 320px;
+  overflow-y: auto;
+}
+
+.searchbar-empty {
+  padding: 1rem;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 0.875rem;
+}
+
+.searchbar-result-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.65rem 0.875rem;
+  width: 100%;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--border);
+  cursor: pointer;
+  text-align: left;
+  transition: var(--transition);
+  font-family: inherit;
+}
+
+.searchbar-result-item:last-child { border-bottom: none; }
+.searchbar-result-item:hover { background: var(--bg-input); }
+
+.searchbar-result-icon { color: var(--primary); flex-shrink: 0; }
+
+.searchbar-result-label {
+  font-size: 0.875rem;
+  color: var(--text);
+  font-weight: 500;
+}
+
+.searchbar-result-sub {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
